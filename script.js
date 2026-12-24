@@ -1,7 +1,11 @@
 "use strict";
 
 // Las tipografías llegan como media="print" para no retrasar la primera imagen.
-document.getElementById("tipos").media = "all";
+// Activarlas antes de que terminen de descargarse volvería a bloquear la página.
+const tipos = document.getElementById("tipos");
+const activarTipos = () => { tipos.media = "all"; };
+if (tipos.sheet) activarTipos();
+else tipos.addEventListener("load", activarTipos, { once: true });
 
 const servicios = {
   corte: { nombre: "Corte", minutos: 30, precio: 6 },
