@@ -1,3 +1,15 @@
+@font-face {
+  font-family: "Abril Fatface";
+  src: url("tipos/abril-fatface.woff2") format("woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: Archivo;
+  src: url("tipos/archivo.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
 /* Pared y tipografía */
 :root {
   --rosa: #f4b6c2;
