@@ -1,0 +1,4 @@
+docs/
+qa/
+lighthouse/
+.playwright-cli/
