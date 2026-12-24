@@ -88,8 +88,14 @@ nav a:hover, summary:hover { text-decoration: underline; text-underline-offset: 
           drop-shadow(8px 14px 8px rgb(83 26 53 / 19%));
 }
 .rotulo { font-size: 38px; letter-spacing: -1px; }
+/* Mientras llega Abril Fatface, el número ocupa el mismo espacio con una fuente del equipo. */
+@font-face {
+  font-family: "Abril provisional";
+  src: local("Georgia"), local("Noto Serif"), local("Times New Roman");
+  size-adjust: 122%;
+}
 .cifra {
-  font: 400 240px var(--rotulo);
+  font: 400 240px "Abril Fatface", "Abril provisional", serif;
   letter-spacing: -9px;
   fill: currentColor;
 }
